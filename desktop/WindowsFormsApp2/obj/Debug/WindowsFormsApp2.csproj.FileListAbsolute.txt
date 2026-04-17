@@ -1,0 +1,20 @@
+C:\Users\UserX\source\repos\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe.config
+C:\Users\UserX\source\repos\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe
+C:\Users\UserX\source\repos\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.pdb
+C:\Users\UserX\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csprojAssemblyReference.cache
+C:\Users\UserX\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Properties.Resources.resources
+C:\Users\UserX\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.GenerateResource.cache
+C:\Users\UserX\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.CoreCompileInputs.cache
+C:\Users\UserX\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.exe
+C:\Users\UserX\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.pdb
+C:\Users\UserX\source\repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form1.resources
+C:\Users\UserX\source\repos\desktop\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form1.resources
+C:\Users\UserX\source\repos\desktop\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.GenerateResource.cache
+C:\Users\UserX\source\repos\desktop\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.CoreCompileInputs.cache
+C:\Users\UserX\source\repos\desktop\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form2.resources
+C:\Users\UserX\source\repos\desktop\WindowsFormsApp2\bin\Debug\Games Access.exe.config
+C:\Users\UserX\source\repos\desktop\WindowsFormsApp2\bin\Debug\Games Access.exe
+C:\Users\UserX\source\repos\desktop\WindowsFormsApp2\bin\Debug\Games Access.pdb
+C:\Users\UserX\source\repos\desktop\WindowsFormsApp2\obj\Debug\GamesAccess.Properties.Resources.resources
+C:\Users\UserX\source\repos\desktop\WindowsFormsApp2\obj\Debug\Games Access.exe
+C:\Users\UserX\source\repos\desktop\WindowsFormsApp2\obj\Debug\Games Access.pdb

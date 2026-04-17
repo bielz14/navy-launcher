@@ -1,0 +1,10 @@
+C:\Users\UserX\source\repos\administrator\administrator\obj\Debug\administrator.Form1.resources
+C:\Users\UserX\source\repos\administrator\administrator\obj\Debug\administrator.Properties.Resources.resources
+C:\Users\UserX\source\repos\administrator\administrator\obj\Debug\administrator.csproj.GenerateResource.cache
+C:\Users\UserX\source\repos\administrator\administrator\obj\Debug\administrator.csproj.CoreCompileInputs.cache
+C:\Users\UserX\source\repos\administrator\administrator\bin\Debug\administrator.exe.config
+C:\Users\UserX\source\repos\administrator\administrator\bin\Debug\administrator.exe
+C:\Users\UserX\source\repos\administrator\administrator\bin\Debug\administrator.pdb
+C:\Users\UserX\source\repos\administrator\administrator\obj\Debug\administrator.exe
+C:\Users\UserX\source\repos\administrator\administrator\obj\Debug\administrator.pdb
+C:\Users\UserX\source\repos\administrator\administrator\obj\Debug\administrator.csprojAssemblyReference.cache
